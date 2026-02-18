@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+🌱 I’m currently learning python.
 <!--
 **Ado-AS/Ado-AS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
